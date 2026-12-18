@@ -1,0 +1,9 @@
+{
+    "uuid": "auto-brightness-and-dark-style@brillianceplus",
+    "name": "Auto Brightness and Dark Style",
+    "description": "Adjusts screen brightness to the ambient light, using an averaged sensor reading and a brightness curve you can shape by dragging.\n\n* Manual brightness changes are kept until the lighting changes\n* Optional automatic keyboard backlight in low light, off when idle\n* Optional automatic dark style\n\nRequires an ambient light sensor. GNOME's own Automatic Screen Brightness is turned off while this extension is enabled, and restored when it is disabled.\n\nBy BrilliancePlus. This is a fork of Adaptive Brightness by dmy3k: https://github.com/dmy3k/gnome-adaptive-brightness",
+    "url": "https://github.com/BrilliancePlus/auto-brightness-and-dark-style",
+    "settings-schema": "org.gnome.shell.extensions.auto-brightness-and-dark-style",
+    "shell-version": ["51"],
+    "session-modes": ["user", "unlock-dialog"]
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.auto-brightness-and-dark-style" path="/org/gnome/shell/extensions/auto-brightness-and-dark-style/">
+    <key name="theme-switch-enabled" type="b">
+      <default>true</default>
+      <summary>Automatic dark style</summary>
+      <description>Use dark style in low light and light style in bright light.</description>
+    </key>
+    <key name="keyboard-backlight-enabled" type="b">
+      <default>true</default>
+      <summary>Automatic keyboard backlight</summary>
+      <description>Turn the keyboard backlight on in low light and off in bright light.</description>
+    </key>
+    <key name="averaging-seconds" type="u">
+      <range min="5" max="120"/>
+      <default>10</default>
+      <summary>Averaging duration</summary>
+      <description>Length of the sensor averaging window in seconds.</description>
+    </key>
+    <key name="sigmoid-parameters" type="(ddd)">
+      <default>(0.05, 400.0, 1.0)</default>
+      <summary>Brightness curve</summary>
+      <description>Minimum brightness, midpoint in lux, and steepness.</description>
+    </key>
+    <key name="restore-gnome-automatic-brightness" type="b">
+      <default>false</default>
+      <summary>Restore GNOME's automatic brightness</summary>
+      <description>Set by the extension when it turns off GNOME's automatic screen brightness, to turn it back on when the extension is disabled.</description>
+    </key>
+    <key name="restore-color-scheme" type="s">
+      <default>''</default>
+      <summary>Style to restore</summary>
+      <description>Set by the extension when it changes the style, to restore the previous one when the extension is disabled.</description>
+    </key>
+  </schema>
+</schemalist>
